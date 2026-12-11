@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #F8F6F1;
+  color: #171717;
+}
+
+button, input, textarea {
+  font: inherit;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.dark-button {
+  background: #171717;
+  color: white;
+  padding: 13px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.dark-button:hover {
+  background: #D97745;
+  transform: translateY(-2px);
+}
+
+.nav-button {
+  padding: 10px 16px;
+  background: #eee9df;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-button:hover {
+  background: #e3d8c8;
+}
+
+.form-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #e5e2dc;
+  border-radius: 9px;
+  outline: none;
+  background: #faf9f6;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.form-input:focus {
+  border-color: #D97745;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(217, 119, 69, 0.1);
+}
+
+::selection {
+  background: #D97745;
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5bdb1;
+  border-radius: 10px;
+}
